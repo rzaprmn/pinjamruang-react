@@ -1,0 +1,441 @@
+.app-wadah {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.kontainer {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 16px;
+  width: 100%;
+}
+
+/* Header */
+.header-utama {
+  background-color: var(--warna-permukaan);
+  border-bottom: 1px solid var(--warna-garis);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.header-konten {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.logo-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-brand h1 {
+  font-size: clamp(1.15rem, 1rem + 0.8vw, 1.35rem);
+  font-weight: 800;
+  color: var(--warna-navy);
+  white-space: nowrap;
+}
+
+.logo-brand span {
+  color: var(--warna-primer);
+}
+
+.badge-semester {
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: #ffe4e6;
+  color: var(--warna-primer);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Main */
+.main-konten {
+  flex: 1;
+  padding-top: 24px;
+  padding-bottom: 48px;
+}
+
+.hero-seksi {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.hero-seksi h2 {
+  font-size: clamp(1.35rem, 1rem + 1.8vw, 2rem);
+  line-height: 1.25;
+  font-weight: 800;
+  color: var(--warna-navy);
+  margin-bottom: 8px;
+}
+
+.hero-seksi p {
+  color: var(--warna-teks-muted);
+  font-size: clamp(0.92rem, 0.88rem + 0.25vw, 1rem);
+  max-width: 65ch;
+  margin-inline: auto;
+}
+
+/* Kontrol Pencarian & Filter */
+.kontrol-filter-wadah {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.input-cari-wadah {
+  width: 100%;
+}
+
+.input-cari {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-md);
+  background-color: var(--warna-permukaan);
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-cari:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* FilterKategori */
+.filter-kategori-wadah {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.label-filter {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--warna-navy);
+}
+
+.filter-tombol-grup {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tombol-filter {
+  background-color: var(--warna-permukaan);
+  border: 1px solid #cbd5e1;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--warna-teks-muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.tombol-filter:hover {
+  background-color: #f1f5f9;
+  color: var(--warna-teks);
+}
+
+.tombol-filter.aktif {
+  background-color: var(--warna-navy);
+  color: #ffffff;
+  border-color: var(--warna-navy);
+}
+
+/* Banner Terpilih (Mobile-first) */
+.banner-terpilih {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.banner-teks span {
+  color: #1d4ed8;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.banner-teks strong {
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.tombol-batal-pilih {
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.tombol-batal-pilih:hover {
+  background-color: #fecaca;
+}
+
+/* Grid Daftar Ruangan (Mobile-first) */
+.grid-daftar-ruang {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 600px) {
+  .main-konten {
+    padding-top: 32px;
+  }
+
+  .banner-terpilih {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    gap: 16px;
+  }
+
+  .grid-daftar-ruang {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-daftar-ruang {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+.daftar-kosong {
+  text-align: center;
+  padding: 48px 16px;
+  background-color: var(--warna-permukaan);
+  border-radius: var(--radius-lg);
+  border: 1px dashed #cbd5e1;
+  color: var(--warna-teks-muted);
+}
+
+/* Kartu Ruangan */
+.kartu-ruangan {
+  min-width: 0;
+  background-color: var(--warna-permukaan);
+  border: 1px solid var(--warna-garis);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.kartu-ruangan:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.1);
+}
+
+.kartu-ruangan.kartu-terpilih {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px #2563eb;
+}
+
+.kartu-banner {
+  height: 90px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.badge-kategori {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: var(--warna-navy);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.badge-status {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.status-tersedia {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.status-terpakai {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.kartu-bodi {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.kartu-judul {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--warna-navy);
+  margin-bottom: 4px;
+}
+
+.kartu-lokasi {
+  font-size: 0.88rem;
+  color: var(--warna-teks-muted);
+  margin-bottom: 12px;
+}
+
+.kartu-fasilitas-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.badge-fasilitas {
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: #f1f5f9;
+  color: #334155;
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Detail SOP */
+.kartu-detail-sop {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 12px;
+  margin-bottom: 16px;
+  font-size: 0.85rem;
+}
+
+.kartu-detail-sop h4 {
+  font-size: 0.85rem;
+  color: var(--warna-navy);
+  margin-bottom: 4px;
+}
+
+.kartu-detail-sop p {
+  color: var(--warna-teks-muted);
+  line-height: 1.5;
+}
+
+.kartu-aksi {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tombol-sop-toggle {
+  background: transparent;
+  border: 1px dashed #cbd5e1;
+  min-height: 44px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  color: var(--warna-teks-muted);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.tombol-sop-toggle:hover {
+  background-color: #f8fafc;
+  color: var(--warna-navy);
+  border-color: #94a3b8;
+}
+
+.tombol-booking {
+  background-color: var(--warna-navy);
+  color: #ffffff;
+  border: none;
+  min-height: 44px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.tombol-booking:hover {
+  background-color: #1e293b;
+}
+
+.tombol-booking.tombol-terpilih {
+  background-color: #16a34a;
+}
+
+/* Footer */
+.footer-utama {
+  background-color: var(--warna-navy);
+  color: #94a3b8;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kartu-ruangan,
+  .tombol-filter,
+  .tombol-sop-toggle,
+  .tombol-booking,
+  .input-cari {
+    transition: none;
+  }
+
+  .kartu-ruangan:hover {
+    transform: none;
+  }
+}
